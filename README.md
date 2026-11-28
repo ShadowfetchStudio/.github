@@ -2,10 +2,10 @@
 
 Shared contribution, support, and security guidance for Shadowfetch Studio projects.
 
-- [Studio website](https://shadowfetchstudio.com)
+- [Studio website](https://www.shadowfetch.com)
 - [GitHub project catalog](https://github.com/ShadowfetchStudio)
-- [Linux & open source](https://www.shadowfetchlinux.org)
-- [Apple apps](https://www.shadowfetch.com)
+- [Shadowfetch Linux documentation and releases](https://github.com/ShadowfetchStudio/shadowfetch-linux)
+- [Apple app catalog](https://www.shadowfetch.com/apps)
 - [Contributing](CONTRIBUTING.md)
 - [Getting support](SUPPORT.md)
 - [Reporting security concerns](SECURITY.md)
